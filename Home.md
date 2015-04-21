@@ -8,6 +8,7 @@ VIATRA-DSE can downloaded from http://git.eclipse.org/c/viatra/org.eclipse.viatr
 
 ##### Examples:
 Based on train benchmark - https://github.com/FTSRG/trainbenchmark
-@DSE operations: org.eclipse.viatra.dse.merge.train
-@EMF-Compare: hu.bme.mit.model.compare.test
-@EMF Diff/Merge: hu.bme.mit.model.diffmerge.test
+
+- DSE operations: org.eclipse.viatra.dse.merge.train
+- EMF-Compare: hu.bme.mit.model.compare.test
+- EMF Diff/Merge: hu.bme.mit.model.diffmerge.test
