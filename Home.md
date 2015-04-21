@@ -7,7 +7,7 @@ Dependencies:
 VIATRA-DSE can downloaded from http://git.eclipse.org/c/viatra/org.eclipse.viatra.git/ 
 
 Examples: 
----------
+=========
 Based on train benchmark - https://github.com/FTSRG/trainbenchmark
 @DSE operations: org.eclipse.viatra.dse.merge.train
 @EMF-Compare: hu.bme.mit.model.compare.test
