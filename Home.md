@@ -26,11 +26,13 @@ https://github.com/FTSRG/dse-merge/blob/master/hu.bme.mit.model.diffmerge.test/s
 ##### Dependencies:
 VIATRA-DSE can downloaded from http://git.eclipse.org/c/viatra/org.eclipse.viatra.git/ 
 EMF-IncQuery: https://www.eclipse.org/incquery/download.php (can be installed also from Eclipse Marketplace)
-##### Examples:
-Based on train benchmark - https://github.com/FTSRG/trainbenchmark
 
 VIATRA-DSE also requires:
 xtext 2.8 https://eclipse.org/Xtext/
+
+##### Examples:
+Based on train benchmark - https://github.com/FTSRG/trainbenchmark
+
 
 It requires https://github.com/FTSRG/trainbenchmark/tree/master/hu.bme.mit.trainbenchmark.emf.model project. (Generate model code, from .genmodel)
 
