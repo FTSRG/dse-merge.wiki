@@ -29,6 +29,8 @@ EMF-IncQuery: https://www.eclipse.org/incquery/download.php (can be installed al
 ##### Examples:
 Based on train benchmark - https://github.com/FTSRG/trainbenchmark
 
+It requires https://github.com/FTSRG/trainbenchmark/tree/master/hu.bme.mit.trainbenchmark.emf.model project. (Generate model code, from .genmodel)
+
 - DSE operations: org.eclipse.viatra.dse.merge.train
 - EMF-Compare: hu.bme.mit.model.compare.test
 - EMF Diff/Merge: hu.bme.mit.model.diffmerge.test
