@@ -29,6 +29,9 @@ EMF-IncQuery: https://www.eclipse.org/incquery/download.php (can be installed al
 ##### Examples:
 Based on train benchmark - https://github.com/FTSRG/trainbenchmark
 
+VIATRA-DSE also requires:
+xtext 2.8 https://eclipse.org/Xtext/
+
 It requires https://github.com/FTSRG/trainbenchmark/tree/master/hu.bme.mit.trainbenchmark.emf.model project. (Generate model code, from .genmodel)
 
 - DSE operations: org.eclipse.viatra.dse.merge.train
