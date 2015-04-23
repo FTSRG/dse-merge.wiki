@@ -20,7 +20,7 @@ _Note: Copy from org.eclipse.viatra.dse.merge.train/org.eclipse.viatra.dse.merge
 https://github.com/FTSRG/dse-merge/blob/master/hu.bme.mit.model.compare.test/src/hu/bme/mit/model/compare/test/EMFCompareTest.java
 
 ####### EMF Diff/Merge
-Currently, this way has several bugs, and the models have to contains UUIDs too.
+Currently, this way has several bugs, and the models have to contain UUIDs too.
 https://github.com/FTSRG/dse-merge/blob/master/hu.bme.mit.model.diffmerge.test/src/hu/bme/mit/model/diffmerge/test/EMFDiffMergeTest.java
 
 ##### Dependencies:
