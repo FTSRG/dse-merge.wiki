@@ -4,7 +4,7 @@ Core Project: org.eclipse.viatra.dse.merge
 _Note: (open model/merge.genmodel and model/scope.genmodel, then the model for both of them)_
 
 ##### How to use it:
-1. Currently, all classes in metamodels have to contain an identified ('id') attribute which has to be ELong tpyed. Each instance of any classes has to have unique identifier.
+1. Currently, all classes in metamodels have to contain an identifier ('id') attribute which has to be ELong tpyed. Each instance of any classes has to have unique identifier.
 2. Create a new IncQuery-project
 3. Create an EMF-IncQuery Query Definition file
 4. Create a "goal", "id2object" and operation based patterns
