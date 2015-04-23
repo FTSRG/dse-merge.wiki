@@ -8,9 +8,9 @@ _Note: (open model/merge.genmodel and model/scope.genmodel, then the model for b
 2. Create a new IncQuery-project
 3. Create an EMF-IncQuery Query Definition file
 4. Create a "goal", "id2object" and operation based patterns
-_Note: Copy from org.eclipse.viatra.dse.merge.train/org.eclipse.viatra.dse.merge.train/patterns.eiq and replace "RailwayElement" with your EClass that contains the identifier attribute_
-"goal" pattern describes that there isn't anymore operation that can be executed
-"id2object" pattern is a helper pattern to search for an object or identifier based on each other.
+   * _Note: Copy from org.eclipse.viatra.dse.merge.train/org.eclipse.viatra.dse.merge.train/patterns.eiq and replace "RailwayElement" with your EClass that contains the identifier attribute_
+   * "goal" pattern describes that there isn't anymore operation that can be executed
+   * "id2object" pattern is a helper pattern to search for an object or identifier based on each other.
 5. Create operations which are inherited form "PatternName"Processor class. The "process" method can use the default operations defined in org.eclipse.viatra.dse.merge/org.eclipse.viatra.dse.merge.operations
 6. Execute compare and search
 
